@@ -40,6 +40,7 @@
                 <img src="{{ asset('img/logo.jpg') }}" alt="Logo"
                     class="w-28 h-28 rounded-full shadow-xl hover:scale-110 transition cursor-pointer select-none"
                     onclick="
+                    
                             //let c = (window.clics || 0) + 1;
                             //window.clics = c;
 
