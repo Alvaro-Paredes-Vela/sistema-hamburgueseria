@@ -1,0 +1,16 @@
+/* Estilo para que la tabla parezca más 'Admin' y menos básica */
+        .table-responsive {
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .table-custom thead {
+            background-color: #dc3545; /* Rojo de hamburguesería */
+            color: white;
+            border: none;
+        }
+        .btn-crear {
+            background-color: #ffc107; /* Amarillo */
+            border-color: #ffc107;
+            color: #212529; /* Texto oscuro */
+            font-weight: bold;
+        }
