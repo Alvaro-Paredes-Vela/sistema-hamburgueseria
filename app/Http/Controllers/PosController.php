@@ -12,6 +12,11 @@ use Illuminate\Support\Facades\DB;
 
 class PosController extends Controller
 {
+    public function nuevo()
+    {
+        return view('welcome');
+    }
+
     public function index()
     {
         $categorias = Categoria::where('visible', true)->orderBy('nombre')->get();

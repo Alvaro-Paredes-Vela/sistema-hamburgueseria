@@ -52,3 +52,6 @@ Route::get('/cierre', [CierreCajaController::class, 'mostrar'])->name('cierre.mo
 Route::post('/cierre/guardar', [CierreCajaController::class, 'guardar'])->name('cierre.guardar');
 
 Route::get('/historial-ventas', [PosController::class, 'historial'])->name('ventas.historial');
+
+// vista a nuevo
+Route::get('/nuevo', [PosController::class, 'nuevo'])->name('nuevo');
